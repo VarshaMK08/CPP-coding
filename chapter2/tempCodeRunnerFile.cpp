@@ -1,0 +1,1 @@
+ cout<<c<<" is greatest ";
